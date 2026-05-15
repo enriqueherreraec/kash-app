@@ -1,4 +1,4 @@
-# KASH App 💸
+# Kash App 💸
 
 KASH App es una aplicación móvil desarrollada en Flutter que permite registrar y administrar gastos personales de forma rápida, organizada y sencilla. El sistema permite almacenar información financiera localmente mediante SQLite, facilitando el control económico del usuario incluso sin conexión a internet.
 
